@@ -598,6 +598,78 @@
      "to": "cf-ray · server:cloudflare"
     }
    ]
+  },
+  {
+   "v": 15,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "probe_set": "0.8.0",
+   "values": {
+    "tok-english": "44",
+    "tok-chinese": "57",
+    "tok-code": "68",
+    "tok-emoji": "73",
+    "template-offset": "+10 (delta 7)",
+    "err-temperature": "Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/99bd8d3d8aed7229912a9fa83323d982cf570b270890c1f2f5a0e3810c083a38 $81.09 of $80.00 used; does not reset. Limit: Per-API key limit. · code 403",
+    "err-maxtokens": "router-validated (no upstream signal)",
+    "err-code-family": "router-validated (no upstream signal)",
+    "finish-vocab": "stop · length",
+    "net-region": "IAD · DeepInfra · direct",
+    "net-genrecord": "record-not-found",
+    "net-headerdna": "cf-ray · server:cloudflare",
+    "net-pathsplit": "DeepInfra · badfmt",
+    "lp-geometry": "logprobs-unsupported",
+    "cap-contextceiling": ">128k ≤200k"
+   },
+   "unavailable": [
+    {
+     "probe": "tok-english",
+     "why": "key rejected (403)"
+    },
+    {
+     "probe": "tok-chinese",
+     "why": "key rejected (403)"
+    },
+    {
+     "probe": "tok-code",
+     "why": "key rejected (403)"
+    },
+    {
+     "probe": "tok-emoji",
+     "why": "key rejected (403)"
+    },
+    {
+     "probe": "template-offset",
+     "why": "key rejected (403)"
+    },
+    {
+     "probe": "finish-vocab",
+     "why": "probe-failed: 403"
+    },
+    {
+     "probe": "net-region",
+     "why": "key rejected (403)"
+    },
+    {
+     "probe": "net-genrecord",
+     "why": "probe-failed: 403"
+    },
+    {
+     "probe": "net-pathsplit",
+     "why": "probe-failed: 403"
+    },
+    {
+     "probe": "lp-geometry",
+     "why": "probe-failed: 403"
+    }
+   ],
+   "moved": [
+    {
+     "probe": "err-temperature",
+     "from": "Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/99bd8d3d8aed7229912a9fa83323d982cf570b270890c1f2f5a0e3810c083a38 $81.09 of $80.00 used; does not reset. · code 403",
+     "to": "Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/99bd8d3d8aed7229912a9fa83323d982cf570b270890c1f2f5a0e3810c083a38 $81.09 of $80.00 used; does not reset. Limit: Per-API key limit. · code 403"
+    }
+   ]
   }
  ]
 }
