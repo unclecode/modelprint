@@ -449,6 +449,84 @@
      "to": "Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/99bd8d3d8aed7229912a9fa83323d982cf570b270890c1f2f5a0e3810c083a38 $81.09 of $80.00 used; does not reset. Limit: Per-API key limit. · code 403"
     }
    ]
+  },
+  {
+   "v": 12,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "probe_set": "0.8.0",
+   "values": {
+    "tok-english": "47",
+    "tok-chinese": "76",
+    "tok-code": "60",
+    "tok-emoji": "93",
+    "template-offset": "+25 (delta 7)",
+    "err-temperature": "nousresearch/hermes-4-405b is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models · code 404",
+    "err-maxtokens": "router-validated (no upstream signal)",
+    "err-code-family": "numeric-code",
+    "finish-vocab": "stop · length",
+    "net-region": "IAD · Nebius · direct",
+    "net-genrecord": "record-not-found",
+    "net-headerdna": "cf-ray · server:cloudflare",
+    "net-pathsplit": "no-upstream-reject-path",
+    "lp-geometry": "δ=0.50 · span=0.23 · k=10",
+    "cap-contextceiling": ">128k ≤200k"
+   },
+   "unavailable": [
+    {
+     "probe": "tok-english",
+     "why": "probe-failed: 404"
+    },
+    {
+     "probe": "tok-chinese",
+     "why": "probe-failed: 404"
+    },
+    {
+     "probe": "tok-code",
+     "why": "probe-failed: 404"
+    },
+    {
+     "probe": "tok-emoji",
+     "why": "probe-failed: 404"
+    },
+    {
+     "probe": "template-offset",
+     "why": "probe-failed: 404"
+    },
+    {
+     "probe": "finish-vocab",
+     "why": "probe-failed: 404"
+    },
+    {
+     "probe": "net-region",
+     "why": "probe-failed: 404"
+    },
+    {
+     "probe": "net-genrecord",
+     "why": "probe-failed: 404"
+    },
+    {
+     "probe": "lp-geometry",
+     "why": "probe-failed: 404"
+    }
+   ],
+   "moved": [
+    {
+     "probe": "err-temperature",
+     "from": "Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/99bd8d3d8aed7229912a9fa83323d982cf570b270890c1f2f5a0e3810c083a38 $81.09 of $80.00 used; does not reset. Limit: Per-API key limit. · code 403",
+     "to": "nousresearch/hermes-4-405b is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models · code 404"
+    },
+    {
+     "probe": "err-code-family",
+     "from": "router-validated (no upstream signal)",
+     "to": "numeric-code"
+    },
+    {
+     "probe": "net-pathsplit",
+     "from": "Nebius · badfmt",
+     "to": "no-upstream-reject-path"
+    }
+   ]
   }
  ]
 }
